@@ -1,1 +1,1 @@
-import{exposeLib as t}from"hel-lib-proxy";const i="comps-vue3-med",e=t(i),n=e.MedPatientCard,d=e.MedVitalSign,o=e.MedExamTimeline,a=e.App;export{a as App,o as MedExamTimeline,n as MedPatientCard,d as MedVitalSign,e as default,e as dtlib};
+import{exposeLib as t}from"hel-lib-proxy";const d="comps-vue3-med",e=t(d),i=e.MedPatientCard,n=e.MedVitalSign,o=e.MedExamTimeline,a=e.MedApp;export{a as MedApp,o as MedExamTimeline,i as MedPatientCard,n as MedVitalSign,e as default,e as dtlib};
