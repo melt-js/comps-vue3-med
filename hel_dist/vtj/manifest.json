@@ -1,16 +1,15 @@
 {
   "protocol": "melt-vtj/1",
   "package": "@melt-js/comps-vue3-med",
-  "version": "2026.12.8-2",
+  "version": "2026.12.9-1",
   "library": "MeltCompsVue3Med",
   "assetsLibrary": "MeltCompsVue3MedMaterial",
   "components": [
     "MedPatientCard",
     "MedVitalSign",
-    "MedExamTimeline",
-    "MedApp"
+    "MedExamTimeline"
   ],
-  "material": "c4756fc355926ccf/material.js",
-  "hel": "c4756fc355926ccf/hel.js",
-  "umd": "c4756fc355926ccf/umd.js"
+  "material": "a5e7c7f14cc58382/material.js",
+  "hel": "a5e7c7f14cc58382/hel.js",
+  "umd": "a5e7c7f14cc58382/umd.js"
 }
